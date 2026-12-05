@@ -7,7 +7,7 @@ Ask any coding question or paste an error; Google Gemini explains it. Dark UI by
 2. `pip install -r requirements.txt`
 3. Copy `.env.example` to `.env` and put your key in it
    (or set the `GEMINI_API_KEY` environment variable)
-4. `python app.py` then open http://127.0.0.1:5000
+4. `python app.py` then open https://codefix-n1mr.onrender.com/
 
 ## Files
 - `app.py` – Flask backend, Gemini API call, SQLite history
